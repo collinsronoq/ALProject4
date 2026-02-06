@@ -1,0 +1,10 @@
+# AL symbols and packages
+.alpackages/
+*.app
+
+# VS Code workspace / credentials
+.vscode/launch.json
+.vscode/settings.json
+
+# Visual Studio
+.vs/
